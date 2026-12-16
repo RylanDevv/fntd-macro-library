@@ -1,3 +1,3 @@
-0
--
-No public build right now
+3
+https://github.com/RylanDevv/fntd-macro-library/releases/download/b3/FNTD-Macro.exe
+Access codes: this build needs a code from the owner
