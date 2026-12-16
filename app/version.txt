@@ -1,3 +1,3 @@
-3
-https://github.com/RylanDevv/fntd-macro-library/releases/download/b3/FNTD-Macro.exe
-Access codes: this build needs a code from the owner
+4
+https://github.com/RylanDevv/fntd-macro-library/releases/download/b4/FNTD-Macro.exe
+Now works on other screen sizes like 1920x1080
