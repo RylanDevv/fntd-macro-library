@@ -1,0 +1,3 @@
+1
+https://github.com/RylanDevv/fntd-macro-library/releases/download/b1/FNTD-Macro.exe
+First public build
