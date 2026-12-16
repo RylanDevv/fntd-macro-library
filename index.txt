@@ -4,3 +4,4 @@
 # For suggested macros, write the units and their traits in the note, for example: Freddy (Damage I), Bonnie (none)
 # The file must be in the macros folder and end in .fntd
 1-1|Pirate Foxy + 4x Endo 02 (solo)|RylanDevv|Easy|1-1-foxy-endo02.fntd|Needs Pirate Withered Foxy and Endo 02. Recorded at 3440x1440.
+1-1|1-1 macro|RylanDevv|Easy|1-1-1-1-macro.fntd||suggested
