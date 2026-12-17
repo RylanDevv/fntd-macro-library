@@ -4,3 +4,4 @@
 # For suggested macros, write the units and their traits in the note, for example: Freddy (Damage I), Bonnie (none)
 # The file must be in the macros folder and end in .fntd
 1-1|1-1 macro|RylanDevv|Easy|1-1-1-1-macro.fntd||suggested
+1-2|3 Pirate Withered Foxy|RylanDevv|Easy|1-2-3-pirate-withered-foxy.fntd|3x Pirate Withered Foxy (any trait). Easy. Wins in about 5 min 40 s.|suggested
