@@ -1,8 +1,4 @@
-6
-https://github.com/RylanDevv/fntd-macro-library/releases/download/b6/FNTD-Macro.exe
-Alts join the same server, suggested macros load at once
-Alts now join the same server as your first account
-One account per screen when you have several screens, corners otherwise
-Suggested macros show the moment the app opens
-New suggested macro for Night 2: three Pirate Withered Foxy
-Clear message when Roblox will not let an account open next to the others
+7
+https://github.com/RylanDevv/fntd-macro-library/releases/download/b7/FNTD-Macro.exe
+You can now see the build number in the app
+You can now see the build number in the app (title bar, header and stats line)
