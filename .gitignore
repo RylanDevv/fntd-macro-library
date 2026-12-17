@@ -1,0 +1,39 @@
+# ---- never commit personal or run-time data from the macro folder ----
+# Chrome profile data: everything inside an alts\altN folder except its README
+farmer/alts/*/*
+!farmer/alts/*/README.md
+farmer/alts_registry.txt
+# settings, logs and run-time files
+farmer/settings.ini
+farmer/macro.log
+farmer/*.log
+farmer/test_out.txt
+farmer/scout/
+farmer/cache/
+farmer/recordings/
+farmer/live/
+farmer/ends/
+farmer/my/
+farmer/diag*/
+farmer/units/
+farmer/tools/live/
+farmer/tools/*_out.txt
+farmer/tools/scout/stop*.txt
+farmer/tools/scout/skip_*.txt
+farmer/tools/scout/cancel_*.txt
+# old copies of the script
+farmer/FNTDMacro_before_*.ahk
+farmer/FNTDMacro_*backup*.ahk
+# secrets, wherever they turn up
+*.key
+*cookie*
+Cookies
+Cookies-journal
+Login Data*
+Web Data*
+Local Storage/
+Session Storage/
+Sessions/
+History*
+Preferences
+Secure Preferences

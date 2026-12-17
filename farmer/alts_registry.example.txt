@@ -1,0 +1,6 @@
+# Copy this file to alts_registry.txt and edit it. One account per line:  Name|folder|slot
+# slot = the hotbar slot (1-5) holding the unit the farmer should place.
+Account1|alts\alt1|1
+Account2|alts\alt2|2
+Account3|alts\alt3|2
+Account4|alts\alt4|2
