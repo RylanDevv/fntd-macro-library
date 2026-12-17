@@ -1,11 +1,8 @@
-5
-https://github.com/RylanDevv/fntd-macro-library/releases/download/b5/FNTD-Macro.exe
-Alts tab for everyone, smaller screens fixed, wins and losses counted
-Alts tab: sign in up to four accounts and open them all with one click
-Each account opens in its own Roblox window, lined up in the screen corners
-The macro now works on smaller screens: lobby walk, elevator, stage pick and unit placing
-Downloaded macros place their units on any screen size
-Wins and losses are counted from the result screen
-Guide: enemy health for every difficulty, and upgrade costs
-Updates are now required: the update screen comes first until you install it
-F3 also stops alts from opening
+6
+https://github.com/RylanDevv/fntd-macro-library/releases/download/b6/FNTD-Macro.exe
+Alts join the same server, suggested macros load at once
+Alts now join the same server as your first account
+One account per screen when you have several screens, corners otherwise
+Suggested macros show the moment the app opens
+New suggested macro for Night 2: three Pirate Withered Foxy
+Clear message when Roblox will not let an account open next to the others
